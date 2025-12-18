@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi there, I'm Pratham Singh!👋
 
-<!--
-**Prathamsingh2908/Prathamsingh2908** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4th Year Student @ Delhi Technological University (DTU)
 
-Here are some ideas to get you started:
+I am an aspiring Software Developer preparing for a career in the tech industry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+Goals: Currently sharpening my skills for upcoming technical interviews and job opportunities.
+
+Problem Solver: Solved 300+ Data Structures and Algorithms (DSA) problems.
+
+Learning: Currently diving deep into JavaScript to master full-stack development.
+
+Language: HTML, CSS, JAVASCRIPT, C++
+
+Connect with Me
+
+LinkedIn:  https://www.linkedin.com/in/pratham-singh-3b7611258/
+
+Email: ps3261712@gmail.com
