@@ -1,6 +1,6 @@
 ## Hi there, I'm Pratham Singh!👋
 
-4th Year Student @ Delhi Technological University (DTU)
+Recent graduate from Delhi Technological University(DTU)
 
 I am an aspiring Software Developer preparing for a career in the tech industry.
 
@@ -8,11 +8,11 @@ About Me
 
 Goals: Currently sharpening my skills for upcoming technical interviews and job opportunities.
 
-Problem Solver: Solved 300+ Data Structures and Algorithms (DSA) problems.
+Problem Solver: Solved 400+ Data Structures and Algorithms (DSA) problems.
 
-Learning: Currently diving deep into JavaScript to master full-stack development.
+Learning: Currently Deep diving into how Backend systems operate on a large scale
 
-Language: HTML, CSS, JAVASCRIPT, C++
+Language: JAVASCRIPT, C++
 
 Connect with Me
 
